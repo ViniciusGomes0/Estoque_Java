@@ -23,7 +23,6 @@
 
 # Java project settings (geral)
 bin/
-out/
 build/
 
 # Maven
