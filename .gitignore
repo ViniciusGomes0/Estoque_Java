@@ -1,0 +1,51 @@
+# Compiled class files
+*.class
+
+# Log files
+*.log
+
+# BlueJ files
+*.ctxt
+
+# Mobile Tools for Java (J2ME)
+.mtj.tmp/
+
+# Package Files #
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# VS Code settings
+.vscode/
+
+# Java project settings (geral)
+bin/
+out/
+build/
+
+# Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# IntelliJ (caso alguém abra no IntelliJ)
+.idea/
+*.iml
+out/
+
+# Eclipse (caso alguém abra no Eclipse)
+.settings/
+.project
+.classpath
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
